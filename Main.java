@@ -5,7 +5,7 @@ public class Main {
         Numeric<Float> n2 = new Numeric<>(-9.76f);
 
         System.out.println("Reciprocal: " + n1.getReciprocal());
-        System.out.printf("Fraction: %.2f\n", n1.getFraction());
+        System.out.printf("Fraction: %g\n", n1.getFraction());
         System.out.println("Abs equal: " + n1.isAbsEqual(n2));
     }
 }
